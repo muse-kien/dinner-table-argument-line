@@ -9,7 +9,7 @@ import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 
 const EXPECTED =
-  "Measuring garlic with your heart is not bold cooking; it is just bullying five different recipes until they all taste like the same loud Tuesday.";
+  "Measure garlic with your heart and five different recipes all come out tasting like the same pan of garlic bread, just with different names on the menu.";
 const EXPECTED_SHA256 = createHash("sha256").update(EXPECTED, "utf8").digest("hex");
 
 function runMain() {
